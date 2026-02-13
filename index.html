@@ -1,0 +1,215 @@
+
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قناة فري فاير | RABI3</title>
+  <meta name="description" content="محتوى فري فاير حصري - استراتيجيات، تريكات، وكل ما يخص اللعبة!">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #38bdf8;
+      --dark: #0f172a;
+      --darker: #1e293b;
+      --light: #f8fafc;
+    }
+    * {
+      font-family: 'Poppins', sans-serif;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: #f8fafc;
+    }
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    nav ul li {
+      display: inline-block;
+      margin: 0 15px;
+    }
+    nav a {
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1em;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: var(--primary);
+    }
+    #hero {
+      text-align: center;
+      padding: 140px 20px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+    }
+    #hero h1 {
+      font-size: 3.8em;
+      margin-bottom: 20px;
+      color: var(--primary);
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    #hero p {
+      font-size: 1.3em;
+      margin-bottom: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      background: var(--primary);
+      color: var(--dark);
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      cursor: pointer;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: transform 0.2s, background 0.3s;
+    }
+    .btn:hover {
+      background: #0ea5e9;
+      transform: translateY(-3px);
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    h2 {
+      color: var(--primary);
+      margin-bottom: 20px;
+      font-size: 2.2em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    footer {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+      font-size: 0.9em;
+      color: #94a3b8;
+    }
+    .warning {
+      color: #f87171;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    @keyframes sparkle {
+      0% {
+        opacity: 0;
+        transform: scale(0);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(2);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#videos">الفيديوهات</a></li>
+        <li><a href="#scripts">سكريبتات</a></li>
+        <li><a href="#about">من أنا</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero">
+    <h1>مرحبًا بكم في قناة RABI3</h1>
+    <p>محتوى فري فاير احترافي وممتع!</p>
+    <button class="btn" onclick="location.href='#videos'">شاهد الفيديوهات</button>
+  </section>
+
+  <section id="videos">
+    <h2>أحدث الفيديوهات</h2>
+    <div class="grid">
+      <!-- أضف فيديوهات يوتيوب هنا -->
+      <div class="card">فيديو 1</div>
+      <div class="card">فيديو 2</div>
+      <div class="card">فيديو 3</div>
+    </div>
+  </section>
+
+  <section id="scripts">
+    <h2>سكريبتات فري فاير الجبارة!</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>سكريبت VIP</h3>
+        <p>دقة تصويب 100% + هيد شوت مضمون + سرعة حركة خارقة!</p>
+      </div>
+      <div class="card">
+        <h3>سكريبت هيد شوت</h3>
+        <p>اضرب رأس الأعداء بسهولة وبدون أخطاء!</p>
+      </div>
+      <div class="card">
+        <h3>سكريبت وول هاك</h3>
+        <p>شوف الأعداء من ورا الجدران واقضي عليهم قبل ما يشوفوك!</p>
+      </div>
+    </div>
+    <p class="warning">⚠️ تحذير: استخدام السكريبتات قد يؤدي إلى حظر حسابك!</p>
+  </section>
+
+  <section id="about">
+    <h2 style="position: relative;">
+      <span style="position: relative; z-index: 1;">من أنا؟</span>
+      <div style="position: absolute; top: -10px; left: 50%; transform: translateX(-50%);">
+        <div style="width: 50px; height: 50px; background: radial-gradient(circle, #ff9900 0%, rgba(255,153,0,0) 70%); border-radius: 50%; animation: sparkle 1s infinite;"></div>
+      </div>
+    </h2>
+    <img src="7.jpg" alt="صورة بروفايل RABI3" style="border-radius: 50%; width: 150px; height: 150px; object-fit: cover; margin-bottom: 20px;">
+    <p>أنا RABI3، صانع محتوى فري فاير محترف!</p>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معي</h2>
+    <ul style="list-style: none; padding: 0;">
+      <li><a href="https://youtube.com/RABI3" target="_blank" style="color: var(--primary);">يوتيوب</a></li>
+      <li><a href="https://facebook.com/HACERS" target="_blank" style="color: var(--primary);">فايسبوك</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 RABI3 | جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
+
